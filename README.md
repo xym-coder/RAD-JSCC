@@ -1,6 +1,6 @@
 # RAD-JSCC
 
-Code release for **RAD-JSCC: Robust and Adaptive Diffusion Joint Source-Channel Coding for Wireless Image Transmission over Pilot-Free Blind Channels**.
+Code release for **RAD-JSCC: Robust and Accelerated Diffusion Joint Source-Channel Coding for Wireless Image Transmission over Pilot-Free Blind Channels**.
 
 ## Environment
 - PyTorch 2.1.0, CUDA 11.8

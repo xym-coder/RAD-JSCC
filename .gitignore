@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+*.log
+*.out
+*.tmp
+.ipynb_checkpoints/
+checkpoint/
+results/
+aligned_full_results/
+thesis_visual_results/

@@ -1,0 +1,14 @@
+torch==2.1.0
+torchvision
+numpy
+Pillow
+einops
+timm
+omegaconf
+xformers
+lpips
+clean-fid
+pytorch-msssim
+torchmetrics
+diffusers
+transformers
